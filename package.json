@@ -1,0 +1,9 @@
+{
+  "name": "mern-llm-proto",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --parallel --filter client --filter server dev",
+    "build": "pnpm --recursive run build",
+    "test": "pnpm --recursive run test"
+  }
+}
